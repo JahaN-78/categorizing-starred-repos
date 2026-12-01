@@ -1,3 +1,33 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": 1113293308,
+      "repo": "saeeddda/my-menu-builder",
+      "url": "https://github.com/saeeddda/my-menu-builder",
+      "description": "Menu builder with sortable js",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 2,
+      "readme_snippet": "# 🎯 Menu Builder - Nested Drag & Drop Menu Creator\n\nA powerful, RTL-supported menu builder with nested drag-drop functionality using Sortable.js. Perfect for Persian/Farsi websites.\n\n## ✨ Features\n\n- ✅ **Nested Menus**: Create unlimited hierarchical menu structures\n- ✅ **Drag & Drop**: Intuitive drag-drop interface with Sortable.js\n- ✅ **Max Depth Control**: Limit menu depth (default: 3 levels)\n- ✅ **RTL Support**: Full right-to-left layout for Persian/Arabic\n- ✅ **Auto-Level Detection**: Automatic `data-level` attribute updates\n- ✅ **JSON Export**: Export menu structure as JSON\n- ✅ **Visual Feedback**: Color-coded levels and notifications\n- ✅ **Responsive Design**: Works on desktop and mobile\n\n## Screenshot\n\n![Screenshot](screenshot.png)\n\n## 📦 Installation\n\n### Step 1: Install Dependencies\n\n```bash\nnpm install\n```\n\nThis installs:\n- `sortablejs` - Drag & drop library\n- `sass` - SCSS compiler\n- `vite` - Development server (optional)\n\n### Step 2: Compile SCSS to CSS\n\n```bash\n# One-time c"
+    },
+    {
+      "id": 1465897955,
+      "repo": "mmdju/farsify",
+      "url": "https://github.com/mmdju/farsify",
+      "description": "Free, open-source React components for Persian and RTL interfaces.",
+      "language": "TypeScript",
+      "topics": [
+        "component-library",
+        "farsi",
+        "persian",
+        "react",
+        "react-components",
+        "rtl",
+        "shadcn",
+        "ui-components"
+      ],
+      "stars": 50,
+      "readme_snippet": "<div align=\"center\">\n\n![Farsify](assets/readme/banner.jpg)\n\n# Farsify\n\n**84 components** for Persian, right-to-left React interfaces.\n\nEvery one is a single file you copy into your project and own from then on.\nNo package of our own to install, no build step, no link back to this site.\n\n[![License](https://img.shields.io/badge/license-FCL%201.0-0b0b0b?style=flat-square)](LICENSE.md)\n[![Components](https://img.shields.io/badge/components-84-0b0b0b?style=flat-square)](components/README.md)\n[![React](https://img.shields.io/badge/React-19-0b0b0b?style=flat-square&logo=react&logoColor=white)](https://react.dev)\n[![Live](https://img.shields.io/badge/live%20previews-farsifyui.ir-0b0b0b?style=flat-square)](https://farsifyui.ir)\n\n[Live previews](https://farsifyui.ir) · [Component index](components/README.md) · [Contributing](CONTRIBUTING.md) · [License](LICENSE.md)\n\n</div>\n\n![Component demos](assets/readme/hero.gif)\n\n## What's included\n\n<div align=\"center\">\n\n| Category | ID | Count | Examples |"
+    }
+  ]
 }
